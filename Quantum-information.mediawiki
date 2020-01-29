@@ -1,2 +1,0 @@
-# Von Neumman entropy
-$$ S = -\tr(\rho\ln\rho) $$
